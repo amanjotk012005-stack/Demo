@@ -1,0 +1,2 @@
+$PSversiontable
+Get-Command
